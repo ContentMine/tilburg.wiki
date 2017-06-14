@@ -21,7 +21,7 @@ publicPapers
 
 0 directories, 12 files
 $ java -jar ../norma-0.5.0-SNAPSHOT-jar-with-dependencies.jar --project publicPapers  --fileFilter '.*/(.*).pdf' --makeProject '(\1)/fulltext.pdf'
-$ tree publicPaperspublicPapers
+$ tree publicPapers
 ├── 10_1186_s13643-015-0004-8
 │   └── fulltext.pdf
 ├── 1749-8546-7-5-S2
