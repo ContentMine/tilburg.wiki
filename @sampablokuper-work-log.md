@@ -841,7 +841,8 @@ $
 $ # java -jar ~/.local/bin/norma-0.5.0-SNAPSHOT-jar-with-dependencies.jar --project corpus --fileFilter '.*/(.*).pdf' --makeProject '../tilburg20170615/(\1)/fulltext.pdf'
 $
 $ # ... would create the cproject output as desired, but annoyingly
-$ # also deletes the source ('corpus') directory.
+$ # also deletes the source ('corpus') directory. See
+$ # https://github.com/ContentMine/norma/issues/68
 $ 
 $ # @petermr confirmed that this is a known issue. I'll use his workaround:
 $
